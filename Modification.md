@@ -3,6 +3,7 @@
 To modify the bot you must first understand the structure
 
 ### Structure
+```
 -src
     -assets
     -commands
@@ -12,20 +13,23 @@ To modify the bot you must first understand the structure
     +memer.js
     +mainClass.js
 +config.json.example
-
+```
 ### Assets
+```
 -audio
 -arrays
-
+```
 ### Arrays - all the sentences used for pls animal/kill/meme/roast/asktrump
+```
 +animals.json
 +kill.json
 +memes.json
 +permgifs.json # this is for when the bot doesn't have the required permissons
 +roasts.json
 +trump.json
-
+```
 ### Commands - not in depth yet
+```
 -animalCommands
 -configCommands
 -currencyCommands
@@ -38,10 +42,11 @@ To modify the bot you must first understand the structure
 -soundCommands
 -textCommands
 -utilityCommands
-
+```
 commands are inside corresponding folders eg pls beg will be in currencycommands/beg.js . to modify commands simply edit the file eg beg.js will be edited to use a different array DB such as beg.json .
 
 ### handlers
+```
 +error.js
 +guildCreate.js
 +guildDelete.js
@@ -49,7 +54,7 @@ commands are inside corresponding folders eg pls beg will be in currencycommands
 +messageCreate.js
 +messageDelete.js
 +rawWS.js
-
+```
 Handlers are used for the person who is building/running the bot eg if there is an error adding a guild to the guild DB it will say that in the terminal
 
 ### Models
