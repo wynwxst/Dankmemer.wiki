@@ -8,7 +8,7 @@ To get redis for windows simply search up `redis port for windows` in google, a 
 
 # Building from source
 ```
-git clone https://github.com/Sakurai07/Dankmemer
+git clone https://github.com/eris9/Dankmemer
 cd Dankmemer
 npm install
 ```
