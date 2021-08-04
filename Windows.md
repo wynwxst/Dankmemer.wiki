@@ -2,13 +2,16 @@
 
 # Dependencies
 Redis-server
+Rethinkdbdash
 Nodejs
 
-To get redis for windows simply search up `redis port for windows` in google, a modified build for dank memer will be added soon
+# Running dependencies:
+go to redis folder and run `redis-server.exe`
+go to rethinkdb folder and run `rethinkdb.exe`
 
 # Building from source
 ```
-git clone https://github.com/eris9/Dankmemer
+git clone https://github.com/apollyon9/Dankmemer
 cd Dankmemer
 npm install
 ```
