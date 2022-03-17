@@ -13,7 +13,7 @@ redis-server
 
 # Building from source
 ```
-git clone https://github.com/eris9/Dankmemer
+git clone https://github.com/n30nyx/Dankmemer
 cd Dankmemer
 npm install
 ```
