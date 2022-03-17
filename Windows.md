@@ -11,7 +11,7 @@ go to rethinkdb folder and run `rethinkdb.exe`
 
 # Building from source
 ```
-git clone https://github.com/apollyon9/Dankmemer
+git clone https://github.com/n30nyx/Dankmemer
 cd Dankmemer
 npm install
 ```
